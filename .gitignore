@@ -2,13 +2,10 @@
 
 # 排除包含真实API_KEY的原始文件
 fofa_search_domain.py
-fofa_search_domain_safe.py
 fofa_search_domain_template.py
 zoomeye_batch_search_domain.py
-zoomeye_batch_search_domain_safe.py
 zoomeye_batch_search_domain_template.py
 zoomeye_batch_search_icp.py
-zoomeye_batch_search_icp_safe.py
 test_fields.py
 test_fields_safe.py
 
@@ -60,4 +57,3 @@ desktop.ini
 file.log
 out.txt
 ip.txt
-README.md
